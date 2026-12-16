@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 export enum SearchType {
@@ -17,6 +17,7 @@ const AUX_SELECT  = 'select';
   templateUrl: './selection-table.component.html',
   styleUrls: ['./selection-table.component.scss'],
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [ CommonModule, FormsModule ]
 })
 
